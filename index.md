@@ -16,3 +16,27 @@ Link to the Project:
     title="Music Analysis Dashboard"
     allowfullscreen
   ></iframe>
+
+  <iframe
+    width="800"
+    height="500"
+    src="https://www.youtube-nocookie.com/embed/0ncAaUUzFXo"
+    title="Music Analysis Dashboard"
+    allowfullscreen
+  ></iframe>
+  
+  <iframe
+    width="800"
+    height="500"
+    src="https://www.youtube-nocookie.com/embed/uihhLrLLSBQ"
+    title="Music Analysis Dashboard"
+    allowfullscreen
+  ></iframe>
+  
+  <iframe
+    width="800"
+    height="500"
+    src="https://www.youtube-nocookie.com/embed/1jiRH8ywpVI"
+    title="Music Analysis Dashboard"
+    allowfullscreen
+  ></iframe>
