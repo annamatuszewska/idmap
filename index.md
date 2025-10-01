@@ -13,7 +13,7 @@ Link to the Project:
     width="800"
     height="500"
     src="https://www.youtube-nocookie.com/embed/Aw8FGZkq_ls"
-    title="Music Analysis Dashboard"
+    title="IDMAP - Music Analysis Dashboard"
     allowfullscreen
   ></iframe>
 
@@ -21,7 +21,7 @@ Link to the Project:
     width="800"
     height="500"
     src="https://www.youtube-nocookie.com/embed/0ncAaUUzFXo"
-    title="Music Analysis Dashboard"
+    title="IDMAP - Rhythmical Analysis Dashboard"
     allowfullscreen
   ></iframe>
   
@@ -29,7 +29,7 @@ Link to the Project:
     width="800"
     height="500"
     src="https://www.youtube-nocookie.com/embed/uihhLrLLSBQ"
-    title="Music Analysis Dashboard"
+    title="IDMAP - Similarity Analysis Dashboard"
     allowfullscreen
   ></iframe>
   
@@ -37,6 +37,6 @@ Link to the Project:
     width="800"
     height="500"
     src="https://www.youtube-nocookie.com/embed/1jiRH8ywpVI"
-    title="Music Analysis Dashboard"
+    title="IDMAP - Comparative Analysis Dashboard"
     allowfullscreen
   ></iframe>
